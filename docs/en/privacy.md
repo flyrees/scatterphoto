@@ -1,9 +1,9 @@
-# Pianyu Privacy Policy
+# Pianyu Terms of Use
 
 ---
 
-- Last updated: November 23, 2026
-- Effective date: November 23, 2026
+- Last updated: December 8, 2026
+- Effective date: December 8, 2026
 
 ---
 

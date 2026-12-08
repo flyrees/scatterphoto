@@ -2,8 +2,8 @@
 
 ---
 
-- Last updated: November 23, 2026
-- Effective date: November 23, 2026
+- Last updated: December 8, 2026
+- Effective date: December 8, 2026
 
 ---
 
@@ -29,7 +29,15 @@ The interface designs, icons, copy and software code of the App are the intellec
 
 ## 5. Membership and Payment
 
-Membership is offered through in-app purchase in the app market. Purchases, renewals and refunds follow the rules of that app market. Membership benefits are as described on the page at the time of purchase.
+Pianyu offers an auto-renewing "Annual Membership" subscription:
+
+1. The subscription period is 1 year, and the price is as shown on the purchase page.
+2. The subscription fee will be charged to your Apple ID account when you confirm the purchase.
+3. Unless auto-renewal is turned off at least 24 hours before the end of the current subscription period, the subscription will renew automatically and the account will be charged within 24 hours before the end of the current period.
+4. After purchase, you can manage or cancel the subscription in Settings → Apple ID → Subscriptions.
+5. Refunds are handled by Apple; please request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+Membership benefits are as described on the page at the time of purchase.
 
 ## 6. Changes and Termination
 
