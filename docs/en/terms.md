@@ -1,4 +1,4 @@
-# Pianyu User Agreement
+# Pianyu Terms of Use
 
 ---
 

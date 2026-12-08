@@ -1,9 +1,9 @@
-# 片屿 · 使用条款与用户协议
+# 片屿 · 隐私政策与使用条款
 
 用 [VitePress](https://vitepress.dev) 搭建的静态站点，承载片屿 App 的：
 
-- 使用条款（`/privacy`）
-- 用户协议（`/terms`）
+- 隐私政策（`/privacy`）
+- 使用条款（`/terms`）
 
 线上地址：<https://flyrees.github.io/scatterphoto/>
 
@@ -26,8 +26,8 @@ docs/
 ├── .vitepress/theme/        # 字体与配色
 ├── public/logo.png          # 片屿 logo（App 图标）
 ├── index.md                 # 首页
-├── privacy.md               # 使用条款
-├── terms.md                 # 用户协议
+├── privacy.md               # 隐私政策
+├── terms.md                 # 使用条款
 └── en/                      # 英文版
 .github/workflows/deploy.yml # 推送 main 自动部署到 Pages
 ```
@@ -36,8 +36,8 @@ docs/
 
 | 想改什么 | 改哪里 |
 | --- | --- |
-| 使用条款 | `docs/privacy.md` |
-| 用户协议 | `docs/terms.md` |
+| 隐私政策 | `docs/privacy.md` |
+| 使用条款 | `docs/terms.md` |
 | 站点标题、描述 | `docs/.vitepress/config.mts` 里的 `title` / `description` |
 | 顶部导航 | `config.mts` 的 `nav` |
 | Logo / 图标 | 替换 `docs/public/logo.png`（同时是网页图标） |
@@ -64,5 +64,5 @@ docs/
 
 ## 注意
 
-- App 内的“使用条款”“用户协议”直接打开本站在线页面，修改文案后 App 无需发版。
-- 使用条款内容要与 App 实际收集的信息、第三方服务保持一致。
+- App 内的“隐私政策”“使用条款”直接打开本站在线页面，修改文案后 App 无需发版。
+- 隐私政策内容要与 App 实际收集的信息、第三方服务保持一致。

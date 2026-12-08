@@ -1,4 +1,4 @@
-# Pianyu Terms of Use
+# Pianyu Privacy Policy
 
 ---
 
@@ -15,13 +15,13 @@ Pianyu ("the App") understands how important your personal information is. We ha
 
 1. **Library content**: to organize your photos and videos, the App reads thumbnails, names, sizes and timestamps of your photo library after you grant access. All of this is processed on your device and is never uploaded to any server.
 2. **Favorites and settings**: the items you favorite, your theme style, group size and cleanup statistics are stored only on your device.
-3. The App has no server of its own and integrates no third-party advertising or analytics SDKs. The web versions of this policy and the user agreement are static pages hosted on GitHub Pages and involve none of your library content.
+3. The App has no server of its own and integrates no third-party advertising or analytics SDKs. The web versions of this policy and the terms of use are static pages hosted on GitHub Pages and involve none of your library content.
 
 ## 2. System Permissions
 
 1. **Photos and videos**: used to read your library and organize it into groups. Deleting items requires the "read and modify" permission in system settings.
 2. **Vibration**: used for haptic feedback when cards land, when you favorite or delete an item; it can be turned off in system settings.
-3. **Network**: used only to open the web versions of this policy and the user agreement inside the App. Opening these pages loads term text only; your photos, videos and personal information are never uploaded.
+3. **Network**: used only to open the web versions of this policy and the terms of use inside the App. Opening these pages loads term text only; your photos, videos and personal information are never uploaded.
 
 If you deny photo access, the App cannot read your library, but your other local settings are unaffected.
 

@@ -7,7 +7,7 @@ const base = process.env.BASE_PATH || '/'
 export default defineConfig({
   lang: 'zh-CN',
   title: '片屿',
-  description: '片屿使用条款与用户协议',
+  description: '片屿隐私政策与使用条款',
 
   base,
   cleanUrls: true,       // 生成 /privacy 而不是 /privacy.html
@@ -25,13 +25,13 @@ export default defineConfig({
       label: '简体中文',
       lang: 'zh-CN',
       title: '片屿',
-      description: '片屿使用条款与用户协议',
+      description: '片屿隐私政策与使用条款',
       themeConfig: {
         siteTitle: '片屿',
         sidebar: [
           { text: '开始', link: '/' },
-          { text: '使用条款', link: '/privacy' },
-          { text: '用户协议', link: '/terms' }
+          { text: '隐私政策', link: '/privacy' },
+          { text: '使用条款', link: '/terms' }
         ],
         returnToTopLabel: '回到顶部',
         sidebarMenuLabel: '菜单',
@@ -46,14 +46,14 @@ export default defineConfig({
       label: 'English',
       lang: 'en-US',
       title: 'Pianyu',
-      description: 'Pianyu Terms of Use and User Agreement',
+      description: 'Pianyu Privacy Policy and Terms of Use',
       link: '/en/',
       themeConfig: {
         siteTitle: 'Pianyu',
         sidebar: [
           { text: 'Start', link: '/en/' },
-          { text: 'Terms of Use', link: '/en/privacy' },
-          { text: 'User Agreement', link: '/en/terms' }
+          { text: 'Privacy Policy', link: '/en/privacy' },
+          { text: 'Terms of Use', link: '/en/terms' }
         ],
         returnToTopLabel: 'Return to top',
         sidebarMenuLabel: 'Menu',
@@ -71,7 +71,7 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#1E9BF0' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: '片屿 · Pianyu' }],
-    ['meta', { property: 'og:description', content: '片屿使用条款与用户协议 · Terms of Use & User Agreement' }],
+    ['meta', { property: 'og:description', content: '片屿隐私政策与使用条款 · Privacy Policy & Terms of Use' }],
     ['meta', { property: 'og:image', content: `${base}logo.png` }]
   ],
 
